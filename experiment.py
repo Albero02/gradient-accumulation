@@ -160,7 +160,7 @@ def main():
     results, first_weights, final_states = {}, {}, {}
     print("Prediction: C should reproduce A up to floating-point rounding; B need not.")
     print(f"Environment: {environment()}")
-    print(f"seed={SEED} | train={len(x)} | test={len(y_test)} | epochs={EPOCHS} | lr={LR}")
+    print(f"seed={SEED} | train={len(x)} | test={len(x_test)} | epochs={EPOCHS} | lr={LR}")
     print(f"Fixed training order SHA256: {order_id}")
     print(f"Initial checkpoint SHA256: {initial_id}")
     for name, size, k in configs:
