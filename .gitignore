@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+results/*.pt
+results/*.json
+results/*.txt
+submission/
